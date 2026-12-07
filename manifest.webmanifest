@@ -1,7 +1,7 @@
 {
-  "name": "A Turma Esquecida — Central do Mestre",
-  "short_name": "Santa Cecília",
-  "description": "Controle de sessão de Ordem Paranormal — Instituto Santa Cecília",
+  "name": "Central do Mestre",
+  "short_name": "Central do Mestre",
+  "description": "Painel móvel para campanhas de RPG",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -9,7 +9,17 @@
   "theme_color": "#151716",
   "lang": "pt-BR",
   "icons": [
-    { "src": "assets/icone_192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "assets/icone_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "assets/icone_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icone_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
