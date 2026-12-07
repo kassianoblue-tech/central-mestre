@@ -1,0 +1,15 @@
+{
+  "name": "A Turma Esquecida — Central do Mestre",
+  "short_name": "Santa Cecília",
+  "description": "Controle de sessão de Ordem Paranormal — Instituto Santa Cecília",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121614",
+  "theme_color": "#151716",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "assets/icone_192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icone_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

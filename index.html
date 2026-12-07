@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#151716" />
+  <meta name="description" content="Central do Mestre de A Turma Esquecida. Acompanhamento móvel de Memórias, Estresse Mental, Gerival, mapas e investigação." />
+  <link rel="icon" href="assets/brasao.webp" type="image/webp" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="style.css" />
+  <title>A Turma Esquecida · Central do Mestre</title>
+</head>
+<body>
+  <aside class="sidebar" aria-label="Navegação principal">
+    <div class="brand"><img src="assets/brasao.webp" alt="Brasão do Instituto Santa Cecília"><div><b>SANTA CECÍLIA</b><small>ARQUIVO RESERVADO · MESTRE</small></div></div>
+    <nav id="sideNav"></nav>
+    <div class="sidebar-bottom"><div class="tiny-motto">DISCIPLINA · MEMÓRIA · FUTURO</div><span>1964 / 2026</span></div>
+  </aside>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="mobile-brand"><img src="assets/brasao.webp" alt=""><div><strong>A TURMA ESQUECIDA</strong><small>CENTRAL DO MESTRE</small></div></div>
+      <div class="desktop-label"><span class="eyebrow">CONFIDENCIAL · CONTROLE DA CAMPANHA</span><strong id="headerTitle">Visão geral</strong></div>
+      <div class="header-actions"><button class="icon-btn" data-action="search" aria-label="Pesquisar" title="Pesquisar"><span>⌕</span></button><button class="icon-btn" data-action="backup" aria-label="Exportar dados" title="Exportar backup">⇩</button></div>
+    </header>
+    <main id="screen" aria-live="polite"></main>
+  </div>
+  <nav id="bottomNav" class="bottom-nav" aria-label="Navegação no celular"></nav>
+  <div id="overlay" class="overlay hidden" aria-hidden="true"><div id="modal" class="modal" role="dialog" aria-modal="true"></div></div>
+  <div id="toast" class="toast" role="status"></div>
+  <input type="file" id="importFile" accept=".json,application/json" hidden />
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="v2.js"></script>
+</body>
+</html>

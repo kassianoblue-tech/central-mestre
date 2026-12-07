@@ -1,0 +1,37 @@
+A TURMA ESQUECIDA | CENTRAL DO MESTRE — VERSÃO 2
+
+VISÃO GERAL
+- Móvel primeiro: menu inferior no celular, painéis e pop-ups de consulta.
+- O seletor de horários é compartilhado. As setas e a lista atualizam o mesmo estado.
+- Selos de Permanência diretamente sobre as plantas do térreo e do primeiro andar.
+- Acervo D01–D24; D07 possui 2 laudos e D09 possui versões antes/depois de Pedro.
+- D05 e D08 também possuem as imagens encontradas nas fontes desta conversa.
+- As posições rituais recuperadas recebem destaque dourado.
+- As posições substituídas exibem a Memória atual. A original fica consultável em seu registro histórico.
+- Pelúcia de Soffia confirmada; o item de Cerra segue aberto.
+- Personagens com cartões compactos, foto opcional enviada pelo usuário, status e EM vinculado.
+- Ressonância Memorial é apenas um conceito narrativo em preparação: ainda sem bônus ou regras definitivas.
+
+COMO PUBLICAR
+1. Extraia o ZIP na raiz de um repositório do GitHub (ou numa pasta publicada).
+2. Ative GitHub Pages para a branch/pasta com o index.html.
+3. Abra a URL HTTPS no celular.
+4. No Android: menu do navegador > Instalar / Adicionar à tela inicial.
+   No iPhone, Safari > Compartilhar > Adicionar à Tela de Início.
+5. Depois do primeiro acesso online e carregamento de arquivos, o app pode operar offline.
+
+DADOS E SEGURANÇA
+- Os dados são salvos automaticamente no armazenamento local do navegador.
+- Celular e notebook não sincronizam automaticamente.
+- Para passar de um aparelho a outro: Exportar JSON e Importar JSON.
+- Faça backup ANTES de atualizar a publicação, limpar o navegador ou desinstalar.
+- A atualização não apaga os dados da versão anterior quando aberta no MESMO endereço e navegador.
+- Fotos carregadas são comprimidas e também salvas localmente; o limite de espaço do navegador varia.
+- A versão HTML independente abre sem servidor, mas persistência de dados em URL file:// pode variar entre navegadores móveis: prefira o GitHub Pages para uso contínuo.
+- Não publique dados pessoais de jogadores ou fotos privadas sem a devida autorização.
+
+FONTES E LIMITES
+- As plantas são as fontes oficiais da campanha; os selos são uma camada visual separada.
+- Algumas Memórias e documentos não produzidos permanecem com campos "a definir".
+- A versão inicial do D09 foi reconstruída a partir da folha marcada já disponível nesta conversa.
+- A aplicação não altera a plataforma Central RPG e não sincroniza com ela.
