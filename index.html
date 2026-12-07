@@ -1,35 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-  <meta name="theme-color" content="#151716" />
-  <meta name="description" content="Central do Mestre de A Turma Esquecida. Acompanhamento móvel de Memórias, Estresse Mental, Gerival, mapas e investigação." />
-  <link rel="icon" href="assets/brasao.webp" type="image/webp" />
-  <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="stylesheet" href="style.css" />
-  <title>A Turma Esquecida · Central do Mestre</title>
-</head>
-<body>
-  <aside class="sidebar" aria-label="Navegação principal">
-    <div class="brand"><img src="assets/brasao.webp" alt="Brasão do Instituto Santa Cecília"><div><b>SANTA CECÍLIA</b><small>ARQUIVO RESERVADO · MESTRE</small></div></div>
-    <nav id="sideNav"></nav>
-    <div class="sidebar-bottom"><div class="tiny-motto">DISCIPLINA · MEMÓRIA · FUTURO</div><span>1964 / 2026</span></div>
-  </aside>
-  <div class="app-shell">
-    <header class="app-header">
-      <div class="mobile-brand"><img src="assets/brasao.webp" alt=""><div><strong>A TURMA ESQUECIDA</strong><small>CENTRAL DO MESTRE</small></div></div>
-      <div class="desktop-label"><span class="eyebrow">CONFIDENCIAL · CONTROLE DA CAMPANHA</span><strong id="headerTitle">Visão geral</strong></div>
-      <div class="header-actions"><button class="icon-btn" data-action="search" aria-label="Pesquisar" title="Pesquisar"><span>⌕</span></button><button class="icon-btn" data-action="backup" aria-label="Exportar dados" title="Exportar backup">⇩</button></div>
-    </header>
-    <main id="screen" aria-live="polite"></main>
-  </div>
-  <nav id="bottomNav" class="bottom-nav" aria-label="Navegação no celular"></nav>
-  <div id="overlay" class="overlay hidden" aria-hidden="true"><div id="modal" class="modal" role="dialog" aria-modal="true"></div></div>
-  <div id="toast" class="toast" role="status"></div>
-  <input type="file" id="importFile" accept=".json,application/json" hidden />
-  <script src="data.js"></script>
-  <script src="app.js"></script>
-  <script src="v2.js"></script>
-</body>
-</html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#151716"><link rel="icon" href="assets/brasao.webp"><link rel="manifest" href="manifest.webmanifest"><title>Central do Mestre — Campanhas</title>
+<style>:root{color-scheme:dark;font-family:system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 80% 0%,#363222,#151a17 50%,#101311);color:#eee4cd;padding:24px}main{max-width:680px;margin:8vh auto}h1{font:clamp(32px,6vw,54px) Georgia,serif;margin:0 0 12px}p{color:#acae9e;line-height:1.5}.eyebrow{color:#d3b170;letter-spacing:.16em;font-size:11px}.campaign{display:flex;gap:16px;text-align:left;align-items:center;width:100%;background:#242a24;border:1px solid #807149;color:#eee4cd;border-radius:16px;padding:18px;text-decoration:none;margin:26px 0}.campaign img{width:74px;height:74px;object-fit:contain;background:#d4bc85;border-radius:12px}.campaign b{font:24px Georgia,serif}.campaign small{display:block;color:#c9bd99;margin-top:5px}.campaign:hover{background:#313529}.hint{font-size:12px}a{color:#f1d596}</style>
+<script src="core/campaigns.js"></script></head><body><main><div class="eyebrow">ARQUIVO DE CAMPANHAS</div><h1>Central do Mestre</h1><p>Escolha uma campanha para abrir seus mapas, personagens, documentos e controles exclusivos.</p><div id="list"></div><p class="hint">Os registros de cada campanha são independentes. O progresso continua salvo neste navegador e pode ser exportado em JSON.</p></main>
+<script>const registry=window.CM_CAMPAIGNS||[];let selected;try{selected=localStorage.getItem('central-mestre.campanha-ativa')}catch{};const id=registry.find(x=>x.id===selected)||registry[0];const qs=new URLSearchParams(location.search);if(id&&qs.get('selecionar')!=='1'){location.replace(new URL(id.href,location.href).href)}else{document.getElementById('list').innerHTML=registry.map(x=>`<a class="campaign" href="${x.href}" data-id="${x.id}"><img src="${x.icone}" alt=""><span><b>${x.titulo}</b><small>${x.subtitulo}</small><small>${x.resumo}</small></span></a>`).join('');document.querySelectorAll('.campaign').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('central-mestre.campanha-ativa',a.dataset.id)}catch{}}));}if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./service-worker.js').catch(()=>{});</script></body></html>
